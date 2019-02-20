@@ -23,6 +23,18 @@ Technologies to use for this project:
    - Javacord
    - Mockito
 
+**Database/Storage**
+ - AWS S3
+ - AWS DynamoDB
+
+**Hosting**
+ - To be hosted on EC2 t2.micro instance (possible scaling in the future if necessary)
+
+## Discord Plugin (Perhaps)
+### _Allows for users to see playlist, skip forward or back, etc_
+ - Javascript
+   - React
+
 
 ## Tenets
 **Tests**
@@ -34,10 +46,17 @@ Technologies to use for this project:
 
 **Near-zero downtime**
  - Allow for little-to-no downtime during upgrade/rollback
+   - Also AWS related Deployment?
 
 **Maintainable**
+
 **Scaleable**
+
 **Documentation**
  - Program architecture
  - Make Wiki pages for most aspects
  - Document in code
+
+**Experiment!**
+ - Try new technologies
+ - Use as much of free tier AWS as possible
